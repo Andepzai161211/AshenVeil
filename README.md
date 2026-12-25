@@ -12,15 +12,6 @@ through a kingdom that refused to end.
 After the installer downloads, run it to install the game and add **Ashen Veil** to the Start menu, where it can be
 found with Windows search. The installer is per-user and does not need administrator access.
 
-To build the Windows installer yourself, install [Inno Setup 6](https://jrsoftware.org/isinfo.php) and run:
-
-```powershell
-.\build.ps1 -Target AshenVeil -Installer
-```
-
-This creates `build\installer\AshenVeilSetup.exe`. To run the unpackaged build instead, use `dist\AshenVeil.exe`;
-keep the `assets` folder and DLLs beside it.
-
 ## How to play
 
 | Action | Keyboard and mouse | Controller |
@@ -96,35 +87,6 @@ Tile letters: `#` solid, `=` one-way, `/ \` slopes, `^ v < >` spikes, `~` water,
 How the rooms were made: the world map, the connections, the gates and the order of abilities were designed by hand in
 `tools/worldgen`. The inside of each room is built from templates with a fixed seed, then checked by moving the real
 player controller through it. Running `worldgen` again overwrites `assets/maps`, including your edits.
-
-## Developer mode
-
-Start with `--dev`. Nothing below exists in a normal launch.
-
-| Key | |
-| --- | --- |
-| F1 / F2 / F3 / F4 | State and AI info / hitboxes / collision / frame rate |
-| F5 / F6 / F7 | Invincible / freeze AI / fly |
-| F8 / F9 / F10 | Unlock everything / reveal the map / defeat what is here |
-| ` | Console: `tp <room>`, `boss <id>`, `spawn <id>`, `give ability:dash`, `weapon <id>`... Tab completes, `help` lists |
-
-### Tests
-
-`AshenVeil.exe --test <name> --log out.txt --save-dir some\folder` runs without a window. The exit code is 0 when
-everything passes. Add `:1/4` to `rooms`, `enemies`, `bosses`, `moves` or `objects` to run one part of four.
-
-| Name | Checks |
-| --- | --- |
-| `rooms` | Every door of every room, in and back out |
-| `objects` | Every item, lever, gate, brazier, hearth, lorestone and person, used in place |
-| `enemies`, `bosses`, `moves` | A bot fights each creature; every attack in every phase is used |
-| `weapons`, `player` | Every attack of every weapon, rites, sigils; movement timing, damage, death and return |
-| `content` | Every reference between data files; every quest, ability, weapon and sigil can be obtained |
-| `saves` | Round trip, damaged and repaired files, bindings, settings |
-| `fuzz:N/1` | 40 seconds of random input, including menus, with seed N |
-| `perf` | Frame time across the map |
-
-`worldgen` itself checks that the game can be completed from start to finish in the intended order.
 
 ## Credits
 
