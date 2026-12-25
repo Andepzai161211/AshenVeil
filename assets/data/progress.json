@@ -1,0 +1,75 @@
+// Sigils (equippable passives), rites (special abilities), relics, keys, shops and ability descriptions.
+{
+  "abilities": {
+    "dash": {"name":"Tollrunner's Step","desc":"Press {dash} on the ground to dash. Jump out of a dash to keep its speed."},
+    "wallcling": {"name":"Briar Grip","desc":"Hold toward a wall to slide down it, then press {jump} to leap away. Works again and again."},
+    "airdash": {"name":"Marrow Wings","desc":"Press {dash} in mid-air. Renewed by landing, clinging to a wall, or bouncing off an enemy."},
+    "doublejump": {"name":"Prism Leap","desc":"Press {jump} again in mid-air to rise on a facet of light."},
+    "climb": {"name":"Pilgrim's Hooks","desc":"Hold up or down on vines and chains to climb them. {jump} lets go."},
+    "slam": {"name":"Falling Bell","desc":"In mid-air, hold down and press {heavy} to crash down. Breaks cracked floors."},
+    "grapple": {"name":"Brass Hook","desc":"Press {grapple} near a brass ring to fly to it. Jump before arriving to keep your speed."},
+    "tide": {"name":"Tideskin","desc":"Water no longer rejects you. Swim freely in any direction and dive beneath the surface."},
+    "chargedash": {"name":"Avalanche Heart","desc":"Keep holding {dash} after a ground dash, then release. Shatters blue-cracked walls."},
+    "glide": {"name":"Petal Mantle","desc":"Press and hold {jump} in mid-air to glide. Rising air will lift you."},
+    "veilstep": {"name":"Veilstep","desc":"Dashes pass through veils, attacks and enemies unharmed."},
+    "cinderskin": {"name":"Cinderskin","desc":"The deep heat of the forges can no longer burn you."},
+    "lucideye": {"name":"Lucid Eye","desc":"See the door between waking and dreaming in the Reliquary of the Nameless."},
+    "lantern": {"name":"The Last Lamp","desc":"Its light pushes back even the dark that the Saint made."}
+  },
+  "rites": {
+    "lance": {"name":"Rite of the Lance","cost":33,"desc":"Hurl a spear of flame that pierces every foe in its path."},
+    "nova": {"name":"Rite of the Furnace","cost":33,"desc":"Burst outward, burning everything close and scattering projectiles."},
+    "wisps": {"name":"Rite of Wandering Lights","cost":33,"desc":"Release five wisps that hunt nearby enemies."},
+    "pillar": {"name":"Rite of the Column","cost":33,"desc":"Raise three pillars of cold fire ahead of you."},
+    "ward": {"name":"Rite of the Ward","cost":50,"desc":"For six seconds, a ward absorbs the next blow and answers it."}
+  },
+  "sigils": {
+    "emberheart": {"name":"Emberheart","cost":1,"desc":"Strikes gather a third more ember."},
+    "featherfall": {"name":"Featherfall","cost":1,"desc":"Move a little faster and dash a little sooner."},
+    "swiftwick": {"name":"Swiftwick","cost":2,"desc":"Attack fifteen percent faster."},
+    "thornskin": {"name":"Thornskin","cost":1,"desc":"When hurt, lash out at everything nearby."},
+    "bonechime": {"name":"Bonechime","cost":2,"desc":"Fallen enemies leave a wisp that fights for you."},
+    "deepbreath": {"name":"Deep Breath","cost":2,"desc":"Kindle candles a third faster."},
+    "echoing": {"name":"Echoing Facet","cost":3,"desc":"Heavy attacks repeat as an echo a moment later."},
+    "oathkeeper": {"name":"Oathkeeper","cost":2,"desc":"Longer mercy after being struck."},
+    "overclock": {"name":"Overclock","cost":2,"desc":"Rites cost a quarter less ember."},
+    "bloomtide": {"name":"Bloomtide","cost":3,"desc":"Slowly regrow your last lost candle out of danger."},
+    "coldfront": {"name":"Coldfront","cost":2,"desc":"Strikes chill enemies, slowing them."},
+    "cindermark": {"name":"Cindermark","cost":2,"desc":"Strikes set enemies alight."},
+    "nightveil": {"name":"Nightveil","cost":2,"desc":"Your dash wounds enemies you pass."},
+    "goldenhour": {"name":"Golden Hour","cost":1,"desc":"Enemies drop half again as many ashmarks, and they fly to you."},
+    "beggars_luck": {"name":"Beggar's Luck","cost":1,"desc":"One blow in eight simply misses you."},
+    "voidheart": {"name":"Hollow Core","cost":3,"desc":"Lose a candle; deal forty percent more damage."},
+    "lullaby": {"name":"Lullaby","cost":2,"desc":"Standing still for a moment gathers ember."},
+    "last_light": {"name":"Last Light","cost":2,"desc":"At one candle, deal seventy percent more damage."},
+    "quarrystone": {"name":"Quarrystone","cost":2,"desc":"Attacks no longer push you back, and hits stagger you less."},
+    "stagheart": {"name":"Stagheart","cost":2,"desc":"Adds a bright blue candle at every hearth."},
+    "resonance": {"name":"Resonance","cost":2,"desc":"Each hit in an unbroken combo adds three percent damage, up to thirty."},
+    "spareheart": {"name":"Spare Heart","cost":3,"desc":"Once per rest, survive a killing blow."},
+    "gravehands": {"name":"Gravehands","cost":2,"desc":"Reach a fifth further with every weapon."},
+    "last_waltz": {"name":"Last Waltz","cost":2,"desc":"Dodging through an attack empowers your next strike."},
+    "nullsong": {"name":"Nullsong","cost":3,"desc":"Rites deal half again as much damage."},
+    "reflection": {"name":"Reflection","cost":3,"desc":"Your strikes can turn projectiles back on their makers."},
+    "lampkeeper": {"name":"Lampkeeper","cost":1,"desc":"Reveals nearby secrets with a faint chime of light."},
+    "waxen_bond": {"name":"Waxen Bond","cost":1,"desc":"Keep half your ashmarks when you fall."}
+  },
+  "relics": {
+    "millstone":"Miller's Token","gravel_tooth":"Tooth of Gravelmaw","acorn":"Living Acorn","hymnal":"Waterlogged Hymnal","tuning_fork":"Miner's Tuning Fork","signet":"Captain's Signet","clapper":"Clapper of the Carillon","schematic":"Schematic of a Son",
+    "pressed_flower":"Pressed Flower","rose_crown":"Crown of Thorns","frozen_tear":"Hesper's Tear","lens":"Cracked Star Lens","anvilchip":"Chip of the First Anvil","blindfold":"Saint's Blindfold","finger_bone":"Reliquary Finger","duelling_glove":"The Duke's Glove",
+    "crownshard":"Shard of the Crown","plumb_line":"Plumb Line","kings_lullaby":"The King's Lullaby","music_box":"Tobble's Music Box","first_match":"The First Match"
+  },
+  "keys": {
+    "seal_bloom":["Garden Flame","The first of three flames that open the Capital."],"seal_frost":["Winter Flame","One of three flames that open the Capital."],"seal_ember":["Deep Flame","One of three flames that open the Capital."],
+    "key_throne":["Duke's Key","Opens the way to the Final Sanctuary, together with the King's Brand."],"kings_brand":["King's Brand","Proof that you have seen what the King saw."],"true_memory":["A True Memory","Before the ash, before the crown: a father, a daughter, and a song."],
+    "king_fallen":["The Crown","It weighs nothing at all."],"veil_lifted":["Clear Sky","For the first time in three hundred years."]
+  },
+  "shops": {
+    "joss": {"title":"Joss's Odds & Ends","items":[["sigil:lampkeeper",120],["shard",220],["sigil:waxen_bond",300],["ore",380,"boss_thornmother"],["shard",650,"ability_doublejump"]]},
+    "wenna": {"title":"Wenna's Candles","items":[["shard",320],["vessel",480],["shard",820,"ability_tide"],["vessel",1100,"seal_bloom"]]},
+    "sable": {"title":"Sable's Wax","items":[["notch",250],["notch",700,"boss_sir_aldric"],["notch",1400,"seal_ember"],["sigil:featherfall",180]]},
+    "dunmore": {"title":"Armoury","forge":true,"items":[["ore",450],["shard",900]]},
+    "garron": {"title":"The Bellows","forge":true,"items":[["ore",600],["ore",900,"boss_forge_mother"]]},
+    "tallow": {"title":"Madame Tallow's","items":[["shard",1500],["vessel",1600],["notch",1800],["ore",1200]]}
+  },
+  "forge": [[1,150],[2,400],[3,800],[4,1500]]
+}

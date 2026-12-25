@@ -1,0 +1,17 @@
+// Lorestones by region, assigned to the stones of a region in the order their rooms are listed.
+{
+  "outskirts": ["Here a Wick is kindled.\nMay it burn as long as it is needed, and not one hour more.\n- Order of Lamplighters","TRAVELLERS: the lamps on this road are lit nightly at the King's expense.\n(Scratched below:) were."],
+  "forest": ["We planted a tree for every child.\nWhen the ash came, the trees kept growing.\nWe did not ask what they were growing on.","Mother Thornmantle was a nurse. Remember that, when she has you by the throat."],
+  "catacombs": ["Here lie the honoured dead of Orrhen.\n(The word 'lie' has been struck out.)","The Abbot says the water is rising because our faith is falling.\nThe mason says it is because of the drains."],
+  "crystal": ["The crystal keeps every sound. We sang to it, to be polite.\nNow it sings back, and it has started taking requests.","Day 40. Stopped digging. The next wall has a face in it, and the face is mine."],
+  "citadel": ["ORDER OF THE DAY: Hold.\nORDER OF THE DAY: Hold.\nORDER OF THE DAY: Hold.","I counted the enemy at the gate this morning. None. As yesterday.\nWe are winning by the widest margin in history."],
+  "machine": ["Unit Nine asked what happens when the work is finished.\nWe gave it more work.","He wanted a son who could not get sick. He forgot to finish the hands.\nWho builds a child and forgets the hands?"],
+  "garden": ["The roses are watered with tears. This is not a figure of speech.\nPlease use the cans provided.","Rosamund swore that nothing under her care would wilt again.\nThe flowers have asked us to ask her to stop."],
+  "frozen": ["Hesper asked the winter to stay one more night, so her brother would not have to march.\nThat was three hundred years ago.","If found, please return to the village of\n(The stone is broken. There is no village.)"],
+  "volcanic": ["The first forge was lit from the First Flame.\nIt is the only fire the King did not put out. He was afraid to go down there.","Ilka made the crown. She said it was the only thing she ever forged that came out heavier than the metal."],
+  "shadow": ["Close your eyes.\nThere. Now we are all the same.","The Saint walked these halls with a lamp, once, looking for anyone left in the dark.\nWhen she found how many, she put it out."],
+  "capital": ["By order of King Halvard: grief is abolished.\nCitizens still in possession of the dead must surrender them at the gate.","The Princess is unwell. The Princess is resting. The Princess is resting. The Princess is resting."],
+  "abyss": ["Everything the kingdom refused to bury had to go somewhere.","I looked down, and it looked up, and we recognised each other."],
+  "dream": ["Papa says if I stay asleep, I'll stay.\nI'm so tired of staying.","In the dream the King has no crown. He has a chair, and a small hand to hold."],
+  "final": ["A Wick is not sent to win.\nA Wick is sent to show that something can burn, and end, and have been worth lighting."]
+}

@@ -1,0 +1,19 @@
+// Visual and audio identity of each region. Colours are RRGGBB.
+// sky0/sky1: backdrop gradient, fog: distance haze, rock/edge: terrain, accent: growth and light,
+// ambient: light multiplied over the scene, motif: silhouettes painted in the parallax layers.
+{
+  "outskirts": {"name":"Forgotten Outskirts","sky0":"2a2c3c","sky1":"8a7468","fog":"6d6468","rock":"23222c","edge":"6b6470","accent":"ffae5c","ambient":"a8a0b0","motif":"ruins","particle":"ash"},
+  "forest":    {"name":"Ashen Forest","sky0":"1e2a2c","sky1":"7c8c78","fog":"5c6c62","rock":"1c2322","edge":"62745c","accent":"cfe88a","ambient":"96a89c","motif":"trees","particle":"leaf"},
+  "catacombs": {"name":"Sunken Catacombs","sky0":"101a24","sky1":"3a5a66","fog":"2c4650","rock":"161c24","edge":"5c6e70","accent":"7ee0f0","ambient":"7890a0","motif":"arches","particle":"drip"},
+  "crystal":   {"name":"Crystal Caverns","sky0":"1a1434","sky1":"6a54a4","fog":"463a78","rock":"1c1830","edge":"6e60a8","accent":"d49cff","ambient":"8c80b8","motif":"crystals","particle":"mote"},
+  "citadel":   {"name":"Abandoned Citadel","sky0":"28303e","sky1":"98927e","fog":"6e6c68","rock":"242730","edge":"80796a","accent":"ffcf74","ambient":"aca79c","motif":"battlements","particle":"dust"},
+  "machine":   {"name":"Ancient Machineworks","sky0":"1c1a1c","sky1":"7a5636","fog":"54402e","rock":"201e20","edge":"7c6248","accent":"ff9c44","ambient":"a08a74","motif":"gears","particle":"spark"},
+  "garden":    {"name":"The Weeping Garden","sky0":"2c2436","sky1":"a8788c","fog":"745a70","rock":"26202c","edge":"7a6a6a","accent":"ffa8cc","ambient":"b498a8","motif":"blossoms","particle":"petal"},
+  "frozen":    {"name":"Frozen Expanse","sky0":"34485e","sky1":"b8ccda","fog":"8ea6b8","rock":"2a3848","edge":"c4dcec","accent":"9ce8ff","ambient":"b0c0d0","motif":"spires","particle":"snow"},
+  "volcanic":  {"name":"Volcanic Depths","sky0":"1c0e10","sky1":"8a3418","fog":"5a2418","rock":"1e1618","edge":"6a4034","accent":"ff7a28","ambient":"a07868","motif":"basalt","particle":"ember"},
+  "shadow":    {"name":"Shadow Sanctuary","sky0":"0c0a18","sky1":"3c3060","fog":"28204a","rock":"121020","edge":"544878","accent":"b48cff","ambient":"8078a8","motif":"candles","particle":"shade"},
+  "capital":   {"name":"The Ruined Capital","sky0":"2a2030","sky1":"b08c58","fog":"7a6250","rock":"28222a","edge":"947a52","accent":"ffe08c","ambient":"b4a08c","motif":"palace","particle":"gold"},
+  "abyss":     {"name":"The Abyss","sky0":"04060e","sky1":"16283e","fog":"0e1a2c","rock":"0a0e18","edge":"2c4460","accent":"64ffd8","ambient":"7088a4","motif":"tendrils","particle":"bubble"},
+  "dream":     {"name":"The Dreaming Realm","sky0":"5a4c94","sky1":"f4c0d4","fog":"b494c8","rock":"4a4078","edge":"d8b8e8","accent":"fff0b0","ambient":"d0c0e0","motif":"moons","particle":"star"},
+  "final":     {"name":"The Final Sanctuary","sky0":"38302e","sky1":"d0b098","fog":"9c8678","rock":"2c2726","edge":"b0a094","accent":"ff9850","ambient":"b8a89c","motif":"pillars","particle":"ash"}
+}

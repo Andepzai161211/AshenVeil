@@ -1,0 +1,19 @@
+// Player movement tuning. Distances are pixels (a tile is 32), times are seconds.
+{
+  "gravity": 2000, "fallMultiplier": 1.38, "maxFall": 980,
+  "jumpForce": 850, "doubleJumpForce": 760, "jumpCut": 0.42,
+  "apexSpeed": 95, "apexGravity": 0.52,
+  "coyote": 0.11, "jumpBuffer": 0.12, "cornerNudge": 11,
+
+  "moveSpeed": 400, "sprintSpeed": 610,
+  "groundAccel": 5200, "groundDecel": 7600, "turnAccel": 11000,
+  "airAccel": 3500, "airDecel": 2100,
+
+  "dashSpeed": 1020, "dashTime": 0.17, "dashCooldown": 0.34, "dashExit": 0.95,
+  "chargeTime": 0.5, "chargeSpeed": 1320, "chargeMax": 1.5,
+
+  "wallSlideSpeed": 135, "wallJumpX": 440, "wallJumpY": 790, "wallJumpLock": 0.13, "wallCoyote": 0.12,
+  "slamSpeed": 1450, "slamWindup": 0.12,
+  "grappleRange": 400, "grappleSpeed": 1150,
+  "glideFall": 92, "updraft": 420, "climbSpeed": 230, "swimSpeed": 310
+}

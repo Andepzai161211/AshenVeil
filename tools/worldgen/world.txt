@@ -1,0 +1,430 @@
+# Ashen Veil world specification.
+# biome <id> <gridX> <gridY> base:<abilities the player is guaranteed to have here>
+# Grid letters are rooms; one cell is 40x23 tiles. Rooms must be rectangles.
+# room lines:   letter template Name | contents | enemy density | features
+#   contents:   thing[!placement]   placements: secret high slam charge veil tide vault
+# link lines:   link A B [gate]     gate geometry is built on A's side
+#   gates: wallcling doublejump climb grapple glide tide chargedash veil slam lever seal3 throne
+
+biome outskirts 0 5 base:
+aabbbccccdd
+aabbbeeeedd
+.fffgeeeehh
+.fffgiiiihh
+.fffgiiii..
+a shrine Wick's Cradle | start hearth npc:maerin lore | 0 |
+b tiers Road of Cold Lamps | cache lore sigil:emberheart!secret npc:joss | 5 | slopes
+c hall Gatehouse Approach | cache | 4 | slopes spikes
+d arena The Toll | boss:tollkeeper | 0 |
+e cavern Cinder Flats | npc:pell shard!secret ore | 7 | slopes
+f cavern The Sunken Field | mini:mb_lampeater shard!high weapon:dual cache relic:millstone!slam | 8 | spikes
+g shaft Dry Well | sigil:featherfall!secret | 2 |
+h arena Gravelmaw's Pit | boss:gravelmaw | 0 |
+i gauntlet Miller's Undercroft | hearth ore!vault cache | 3 | spikes moving
+link a b
+link b c
+link b e
+link c d
+link e g
+link g f
+link i g lever
+link i h
+link e i
+link d forest.a
+link f crystal.a
+
+biome forest 11 5 base:dash
+aabbbbccddd
+aaeeffccddd
+ggeeffhhddd
+ggeeffhhiii
+gg..ffjjiii
+a cavern Ashen Eaves | hearth npc:orla lore | 3 | slopes vines
+b gauntlet Canopy Walk | cache sigil:swiftwick!secret | 4 | crumble spikes
+c arena Thornmantle's Bower | boss:thornmother | 0 |
+d cavern The Grey Boughs | mini:mb_elderbark weapon:spear shard!high | 9 | vines
+e cavern Hollow Trunk | shard!secret npc:tobble | 6 | vines
+f cavern Rootfall | cache ore!secret relic:acorn!veil | 6 | spikes
+g tiers Moss Cellar | sigil:thornskin lore cache!slam | 6 | slopes
+h arena Stag's Clearing | boss:antler_king | 0 |
+i tiers Lanternmoss Grove | hearth npc:sable vessel!charge cache | 6 | slopes updraft
+j shrine The Quiet Stump | npc:hobb | 0 |
+link a b
+link b c
+link a e
+link a g
+link e b
+link e f
+link f j
+link f h
+link c d
+link d i
+link j i
+link g e
+link d citadel.h
+link d garden.a climb
+link f catacombs.b
+link j catacombs.c lever
+
+biome catacombs 11 10 base:dash,wallcling
+aabbbbccddd
+aabbbbccddd
+eeeffgghhhh
+eeeffgghhhh
+.iiiigg.jj.
+a cavern Flooded Stair | cache lore | 5 | water
+b tiers Nave of Bones | mini:mb_gravewarden weapon:scythe sigil:bonechime!secret | 8 | water spikes
+c shrine Candlewright's Rest | hearth npc:wenna npc:brother_tam | 0 |
+d cavern Tidal Crypts | shard!tide ore | 7 | water
+e tiers Ossuary | ability:climb cache | 6 | spikes
+f arena The Marrow Court | boss:ossuary_twins | 0 |
+g cavern Sump Shaft | vessel!secret | 5 | water
+h cavern Choir of the Drowned | shard!secret relic:hymnal!tide lore | 9 | water vines
+i hall Sealed Reliquary | hearth sigil:deepbreath cache!veil | 5 | spikes
+j arena The Drowned Altar | boss:drowned_abbot | 0 |
+link a b
+link b c
+link c d
+link a e
+link e f
+link b f
+link f g
+link g c
+link g h
+link h j
+link g i tide
+link i e lever
+link d h
+link a crystal.d
+link h machine.e tide
+link i shadow.a slam
+
+biome crystal 0 10 base:dash,wallcling
+aaabbcccddd
+aaabbcccddd
+eeefffffgg.
+eeehhiiigg.
+jjjhhiiigg.
+a cavern Glittering Descent | cache lore | 6 | crystals spikes
+b shrine Echo Shrine | hearth npc:quill | 0 |
+c tiers Refraction Halls | rite:lance ore cache!secret | 8 | crystals
+d gauntlet Geode Causeway | shard!high mini:mb_geodeheart | 4 | spikes moving
+e cavern Singing Grotto | sigil:echoing!secret npc:ister | 7 | crystals
+f hall Lightless Vein | cache ore!vault | 6 | dark spikes
+g cavern Fracture | weapon:bow shard!charge | 7 | crystals updraft
+h arena Prism Throne | boss:prism_matriarch | 0 |
+i arena The Standing Tone | boss:resonant_colossus | 0 |
+j hall Facet Deep | hearth lore | 5 | crystals
+link a b
+link b c
+link c d
+link a e
+link e f
+link c f
+link f g
+link e h
+link h i
+link i g
+link j h
+link e j
+link j volcanic.a slam
+link volcanic.c g lever
+
+biome citadel 11 0 base:dash,wallcling
+aabbbbcccdd
+aabbbbcccdd
+eeffffggghh
+eeffffggghh
+iiijjjjkkhh
+a cavern Signal Tower | shard!high lore | 5 | vines
+b gauntlet Broken Battlements | cache relic:signet!secret | 5 | crumble spikes
+c tiers Hall of Banners | sigil:oathkeeper ore!slam | 9 | spikes
+d arena Belfry of Iron | boss:siege_bell | 0 |
+e tiers Garrison | mini:mb_captain cache | 7 | slopes
+f cavern Inner Keep | weapon:greatsword shard!secret npc:ferrin | 9 | spikes
+g arena The Unrelieved Post | boss:sir_aldric | 0 |
+h cavern The Long Stair | cache lore | 6 | slopes
+i hall Postern Gate | hearth vessel!charge | 4 | slopes
+j hall Drawbridge | cache npc:gate_twins | 5 | spikes moving
+k shrine Quartermaster's Hearth | hearth npc:dunmore | 0 |
+link h k
+link k j
+link j i
+link i e
+link e f
+link f g
+link j f
+link g h
+link e a
+link a b
+link b c
+link c d doublejump
+link c g
+link f b
+link e frozen.h doublejump
+link h capital.e seal3
+
+biome machine 22 10 base:dash,wallcling,tide
+aaabbccccdd
+aaabbccccdd
+eeffffggghh
+eeffffggghh
+eeiijjjkkhh
+a tiers Intake Hall | cache lore | 7 | conveyors
+b shrine Foreman's Stove | hearth npc:cogsworth_ada | 0 |
+c gauntlet Piston Gallery | shard!secret mini:mb_pressman | 5 | crushers moving
+d arena The Control Dais | boss:overseer | 0 |
+e cavern Slag Chute | hearth cache | 6 | conveyors spikes
+f cavern The Great Gear | ore npc:little_nine vessel!high | 9 | moving
+g tiers Assembly Line | sigil:overclock!secret weapon:hammer | 9 | conveyors crushers
+h cavern Counterweight Shaft | shard!vault cache | 6 | moving grapples
+i shrine Blueprint Vault | relic:schematic!veil lore npc:vesper | 0 |
+j hall Dead Furnace | rite:nova ore!charge | 6 | spikes
+k arena The Unlit Cradle | boss:the_unfinished | 0 |
+link a b
+link b c
+link c d
+link a e
+link e f
+link b f
+link f g
+link g h
+link d h
+link c g
+link e i
+link i j
+link j k
+link k h
+link a catacombs.d lever
+link a garden.f lever
+link abyss.d h lever
+
+biome garden 22 5 base:dash,wallcling,climb
+aabbbcccdde
+aabbbcccdde
+ffbbbgghhhe
+ffiiigghhhe
+ffiiijjjjj.
+a cavern Petal Gate | hearth npc:lune lore | 3 | vines
+b cavern Weeping Terraces | shard!secret cache mini:mb_thornqueen | 9 | vines water
+c tiers Glasshouse | sigil:bloomtide ore | 8 | slopes
+d arena The Rose Court | boss:rose_tyrant | 0 |
+e shaft Windwell | relic:pressed_flower!high | 3 | updraft
+f tiers Compost Vaults | cache weapon:whip | 7 | spikes
+g arena The Gardener's Plot | boss:weeping_gardener | 0 |
+h tiers The Overgrown Maze | shard!charge lore hearth | 8 | vines spikes
+i cavern Nectar Pools | rite:wisps vessel!tide npc:bramble | 7 | water
+j gauntlet Root Promenade | cache ore!veil | 5 | crumble spikes
+link a b
+link a f
+link b c
+link b i
+link b g
+link i g
+link g h
+link i j
+link f i
+link h j
+link h e glide
+link e d
+link d c lever
+link f forest.i lever
+link capital.h e lever
+
+biome frozen 0 0 base:dash,wallcling,doublejump
+aaabbbbccdd
+aaabbbbccdd
+eeeeffggghh
+eeeeffggghh
+iiijjjkkkhh
+a cavern The White Silence | shard!secret lore cache | 8 | ice spikes
+b gauntlet Glacier Steps | ore!high | 5 | ice moving spikes
+c arena Avalanche Shelf | boss:avalanche | 0 |
+d shrine Windbreak Cairn | hearth npc:hale | 0 |
+e tiers Frostbitten Barracks | hearth mini:mb_frostmarshal sigil:coldfront cache | 9 | ice spikes
+f arena Chapel of Rime | boss:rime_sister | 0 |
+g cavern Icefall | rite:pillar shard!charge | 7 | ice vines
+h cavern Snowblind Pass | cache lore | 6 | ice updraft
+i hall Buried Observatory | relic:lens!vault npc:astra | 3 | ice
+j hall Thin Ice | vessel!veil ore | 6 | ice water
+k hall Frozen Aqueduct | cache | 5 | ice spikes
+link h d
+link h g
+link g c
+link c d
+link c b
+link b a
+link a e
+link e f chargedash
+link f g lever
+link e i
+link i j
+link j k
+link k h
+link k outskirts.c lever
+
+biome volcanic 0 15 base:dash,wallcling,doublejump,slam
+aaabbccccdd
+aaabbccccdd
+eeeefffggdd
+eeeefffgghh
+iijjjjjgghh
+a cavern Scorched Threshold | cache lore | 6 | lava
+b shrine Bellows Hearth | hearth npc:smith_garron | 0 |
+c gauntlet Magma Causeway | shard!secret mini:mb_slagking | 5 | lava moving
+d cavern Obsidian Spine | sigil:cindermark!high cache | 7 | lava spikes
+e cavern The Slag Sea | weapon:chain ore shard!vault | 9 | lava heat
+f arena Wyrm's Hollow | boss:cinder_wyrm | 0 |
+g cavern Flue | hearth cache | 5 | updraft lava
+h cavern Quench Pools | vessel!tide npc:ember_child lore | 6 | water lava
+i arena The First Forge | boss:forge_mother | 0 |
+j gauntlet The Long Burn | relic:anvilchip!secret ore | 5 | lava heat crumble
+link a b
+link b c
+link c d
+link c f
+link f g
+link e f
+link g h
+link d h
+link g j
+link j i
+link i e lever
+link a e
+link h shadow.e lever
+
+biome shadow 11 15 base:dash,wallcling,doublejump,tide,slam
+aaabbbbccdd
+aaabbbbccdd
+eeffggggghh
+eeffggggghh
+iijjjjkkkhh
+a cavern Vestibule of Dusk | cache lore | 6 | dark
+b tiers Nave Without Light | sigil:nightveil!secret mini:mb_deacon | 9 | dark spikes
+c shrine Blind Confessional | hearth npc:sister_noct | 0 |
+d arena Reliquary of Hands | boss:thousand_hands | 0 |
+e tiers Umbral Cells | shard!high cache | 7 | dark
+f arena The Lampless Altar | boss:lampless_saint | 0 |
+g cavern The Black Cloister | weapon:dagger shard!veil ore | 9 | dark vines
+h cavern Penitent's Fall | cache lore | 6 | dark spikes
+i shrine Extinguished Shrine | hearth ability:lantern npc:the_lampwright | 0 | dark
+j hall Whispering Gallery | rite:ward vessel!charge | 6 | dark spikes
+k hall Veiled Passage | relic:blindfold!veil cache | 6 | dark
+link a b
+link b c
+link c d
+link a e
+link e f
+link f g
+link b g
+link e i
+link i j
+link j g
+link j k
+link k h veil
+link g h
+link d h
+link h abyss.e veil
+
+biome capital 22 0 base:dash,wallcling,doublejump,airdash,climb,slam,grapple,tide,glide,chargedash,cinderskin
+aabbbbccddd
+aabbbbccddd
+eeffffgghhh
+eeffffgghhh
+iijjjkkkhhh
+a cavern Gate of Three Flames | lore cache | 5 | grapples
+b tiers Processional | mini:mb_herald sigil:goldenhour shard!secret | 9 | spikes
+c shrine Chandler's Row | hearth npc:tallow_madame | 0 |
+d gauntlet The Regent's Stair | ore cache | 6 | crushers moving
+e tiers Lower Quarter | hearth cache npc:nim | 7 | slopes
+f cavern Drowned Market | shard!tide sigil:beggars_luck!secret | 10 | water grapples
+g arena The Duelling Floor | boss:duke_corvane | 0 |
+h cavern Palace Rampart | relic:crownshard!veil ore!charge | 10 | updraft spikes
+i shrine Beggar's Arch | npc:old_king_fool | 0 |
+j hall Tallow Street | cache lore | 7 | slopes
+k arena The Gilded Ballroom | boss:gilded_court | 0 |
+link a b
+link b c
+link c d
+link a e
+link e f
+link f g
+link b f
+link g h
+link d h
+link i j
+link j k
+link e i
+link f j
+link k h lever
+link i garden.a lever
+link d final.a throne
+
+biome abyss 22 15 base:dash,wallcling,doublejump,airdash,climb,slam,tide,veilstep,lantern
+aabbbbcccdd
+aabbbbcccdd
+eeeffgggghh
+eeeffgggghh
+iiiffjjjjhh
+a cavern Edge of Memory | hearth lore | 4 | dark
+b tiers Falling Dark | shard!secret sigil:voidheart | 9 | dark spikes
+c cavern Sea of Names | mini:mb_nameless cache ore | 9 | dark water
+d arena The Null Choir | boss:null_choir | 0 |
+e cavern Pressure | hearth cache npc:drowned_pilgrim | 7 | dark water
+f cavern The Throat | shard!high | 7 | dark updraft spikes
+g cavern Drift | vessel!secret ore!veil | 9 | dark moving
+h cavern Black Meridian | relic:plumb_line!charge cache | 8 | dark spikes
+i shrine Reliquary of the Nameless | ability:lucideye portal:dream.a lore | 0 | dark
+j arena The Unborn Tide | boss:unborn_tide | 0 |
+link a b
+link b c
+link c d
+link a e
+link e f
+link f i veil
+link f g
+link b f
+link g h
+link h d
+link g j
+link f j lever
+
+biome dream 35 6 base:dash,wallcling,doublejump,airdash,climb,slam,grapple,tide,veilstep,lantern,lucideye
+aabbbcc
+aabbbcc
+ddeeecc
+ddeeeff
+gggggff
+a cavern The Soft Shore | hearth portal:abyss.i npc:the_child lore | 3 | water
+b cavern Upside Orchard | shard!high sigil:lullaby mini:mb_sandman | 8 | vines crumble
+c cavern Staircase to Nowhere | weapon:veilglass cache | 7 | moving updraft
+d cavern Nursery of Stars | shard!secret ore lore | 7 | grapples
+e arena The Mirror | boss:echo_wick | 0 |
+f arena Bedside of the King | boss:sleeping_king | 0 |
+g gauntlet Corridor of Doors | hearth relic:music_box!vault | 5 | crumble moving
+link a b
+link b c
+link a d
+link d e
+link e b
+link d g
+link g f
+link c f lever
+
+biome final 33 0 base:dash,wallcling,doublejump,airdash,climb,slam,grapple,tide,glide,chargedash,cinderskin,veilstep,lantern
+aabbbccc
+aabbbccc
+ddbbbeee
+ddfffeee
+ddfff...
+a shrine Threshold of Ash | hearth npc:maerin_last lore | 0 |
+b gauntlet Ladder of Cinders | cache shard!secret | 7 | spikes moving
+c tiers Choir Loft | mini:mb_seraph sigil:last_light vessel!veil | 10 | spikes
+d cavern The Last Ossuary | relic:first_match!charge weapon:firstflame ore | 9 | spikes
+e arena Antechamber of the Veil | boss:veil_warden | 0 |
+f arena Throne of the Ashen King | boss:ashen_king | 0 |
+link a b
+link b c
+link a d
+link c e
+link e f
