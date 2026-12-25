@@ -6,17 +6,22 @@ through a kingdom that refused to end.
 14 regions, 137 connected rooms, 60 enemies, 14 elder beasts, 29 bosses, 12 weapons, 14 abilities, 5 rites, 28 sigils,
 26 quests, 31 people and two endings.
 
-## Install and play
+## Install
 
-Build the Windows installer with PowerShell and [Inno Setup 6](https://jrsoftware.org/isinfo.php) installed:
+[Click here to install Ashen Veil](https://github.com/Andepzai161211/AshenVeil/releases/latest/download/AshenVeilSetup.exe).
+After the installer downloads, run it to install the game and add **Ashen Veil** to the Start menu, where it can be
+found with Windows search. The installer is per-user and does not need administrator access.
+
+To build the Windows installer yourself, install [Inno Setup 6](https://jrsoftware.org/isinfo.php) and run:
 
 ```powershell
 .\build.ps1 -Target AshenVeil -Installer
 ```
 
-This creates `build\installer\AshenVeilSetup.exe`. Run it to install the game and add **Ashen Veil** to the Start
-menu, where it can be found with Windows search. The installer is per-user and does not need administrator access.
-To run the unpackaged build instead, use `dist\AshenVeil.exe`; keep the `assets` folder and DLLs beside it.
+This creates `build\installer\AshenVeilSetup.exe`. To run the unpackaged build instead, use `dist\AshenVeil.exe`;
+keep the `assets` folder and DLLs beside it.
+
+## How to play
 
 | Action | Keyboard and mouse | Controller |
 | --- | --- | --- |
