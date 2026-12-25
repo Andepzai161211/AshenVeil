@@ -6,9 +6,17 @@ through a kingdom that refused to end.
 14 regions, 137 connected rooms, 60 enemies, 14 elder beasts, 29 bosses, 12 weapons, 14 abilities, 5 rites, 28 sigils,
 26 quests, 31 people and two endings.
 
-## Play
+## Install and play
 
-Run `dist\AshenVeil.exe`. The `assets` folder and the DLLs must stay beside it.
+Build the Windows installer with PowerShell and [Inno Setup 6](https://jrsoftware.org/isinfo.php) installed:
+
+```powershell
+.\build.ps1 -Target AshenVeil -Installer
+```
+
+This creates `build\installer\AshenVeilSetup.exe`. Run it to install the game and add **Ashen Veil** to the Start
+menu, where it can be found with Windows search. The installer is per-user and does not need administrator access.
+To run the unpackaged build instead, use `dist\AshenVeil.exe`; keep the `assets` folder and DLLs beside it.
 
 | Action | Keyboard and mouse | Controller |
 | --- | --- | --- |
@@ -46,6 +54,7 @@ and SDL3_ttf are included in `third_party`.
 ```powershell
 .\build.ps1 -Target AshenVeil          # build\bin\AshenVeil.exe, uses .\assets directly
 .\build.ps1 -Target AshenVeil -Dist    # also writes a folder to ship: dist\
+.\build.ps1 -Target AshenVeil -Installer # builds dist\ and packages build\installer\AshenVeilSetup.exe
 .\build.ps1 -Target all -Config Debug
 ```
 

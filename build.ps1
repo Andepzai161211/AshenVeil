@@ -1,6 +1,6 @@
 # Configures and builds Ashen Veil with the CMake/Ninja bundled in Visual Studio.
-# Usage: .\build.ps1 [-Target AshenVeil|worldgen|assetgen|all] [-Config Release|Debug] [-Dist]
-param([string]$Target = 'all', [string]$Config = 'Release', [switch]$Dist)
+# Usage: .\build.ps1 [-Target AshenVeil|worldgen|assetgen|all] [-Config Release|Debug] [-Dist] [-Installer]
+param([string]$Target = 'all', [string]$Config = 'Release', [switch]$Dist, [switch]$Installer)
 $ErrorActionPreference = 'Stop'
 $root = $PSScriptRoot
 $vswhere = "${env:ProgramFiles(x86)}\Microsoft Visual Studio\Installer\vswhere.exe"
@@ -24,4 +24,23 @@ if (-not (Test-Path "$build\build.ninja")) {
 $jobs = [Math]::Max(2, [int]$env:NUMBER_OF_PROCESSORS - 2)
 & $cmake --build $build --target $Target -j $jobs -- -k 0
 if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
-if ($Dist) { & $cmake --install $build --prefix "$root\dist" | Select-Object -Last 1 }
+if ($Dist -or $Installer) {
+    & $cmake --install $build --prefix "$root\dist" | Select-Object -Last 1
+    if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+}
+if ($Installer) {
+    if ($Target -ne 'AshenVeil') { throw 'Use -Target AshenVeil when building the installer.' }
+    $iscc = Get-Command 'ISCC.exe' -ErrorAction SilentlyContinue
+    $isccPath = if ($iscc) { $iscc.Source } else { $null }
+    if (-not $isccPath) {
+        $isccCandidates = @(
+            "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe",
+            "$env:ProgramFiles\Inno Setup 6\ISCC.exe",
+            "$env:LOCALAPPDATA\Programs\Inno Setup 6\ISCC.exe"
+        )
+        $isccPath = $isccCandidates | Where-Object { Test-Path -LiteralPath $_ } | Select-Object -First 1
+    }
+    if (-not (Test-Path $isccPath)) { throw 'Inno Setup 6 is required. Install it, then rerun with -Installer.' }
+    & $isccPath "$root\installer\AshenVeil.iss"
+    if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+}
